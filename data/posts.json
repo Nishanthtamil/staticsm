@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "username": "coder_js",
+    "content": "Just finished building a static social media site with Next.js! 🚀",
+    "timestamp": "2-hour ago",
+    "likes": 120
+  },
+  {
+    "id": "2",
+    "username": "rust_ace",
+    "content": "Is it just me, or is the borrow checker actually your best friend?",
+    "timestamp": "5-hour ago",
+    "likes": 85
+  },
+  {
+    "id": "3",
+    "username": "dev_hero",
+    "content": "Tailwind CSS makes styling so much faster. I can't go back to raw CSS.",
+    "timestamp": "1-day ago",
+    "likes": 45
+  }
+]
